@@ -1,0 +1,52 @@
+From 26c413e7853a811e02d6819a8f984f4f85abb276 Mon Sep 17 00:00:00 2001
+From: Robert Berger <Robert.Berger@ReliableEmbeddedSystems.com>
+Date: Fri, 11 Dec 2026 20:54:57 +0000
+Subject: [PATCH] POLLUX-SOM-NOR-PARTITIONS-00A0.dtso added
+
+Upstream-Status: Inappropriate [Product-specific]
+Signed-off-by: Robert Berger <Robert.Berger@ReliableEmbeddedSystems.com>
+---
+ .../POLLUX-SOM-NOR-PARTITIONS-00A0.dtso       | 31 +++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+ create mode 100644 arch/arm64/boot/dts/freescale/POLLUX-SOM-NOR-PARTITIONS-00A0.dtso
+
+diff --git a/arch/arm64/boot/dts/freescale/POLLUX-SOM-NOR-PARTITIONS-00A0.dtso b/arch/arm64/boot/dts/freescale/POLLUX-SOM-NOR-PARTITIONS-00A0.dtso
+new file mode 100644
+index 000000000..1ecd964d0
+--- /dev/null
++++ b/arch/arm64/boot/dts/freescale/POLLUX-SOM-NOR-PARTITIONS-00A0.dtso
+@@ -0,0 +1,31 @@
++// SPDX-License-Identifier: GPL-2.0-or-later OR MIT
++/dts-v1/;
++/plugin/;
++
++&som_flash {
++	partitions {
++		compatible = "fixed-partitions";
++		#address-cells = <1>;
++		#size-cells = <1>;
++
++		partition@0 {
++			label = "u-boot";
++			reg = <0x00000000 0x003c0000>;
++		};
++
++		partition@3c0000 {
++			label = "env";
++			reg = <0x003c0000 0x00020000>;
++		};
++
++		partition@3e0000 {
++			label = "env_redund";
++			reg = <0x003e0000 0x00020000>;
++		};
++
++		partition@400000 {
++			label = "none";
++			reg = <0x00400000 0x03c00000>;
++		};
++	};
++};
+-- 
+2.56.0
+
