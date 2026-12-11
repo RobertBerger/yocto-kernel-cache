@@ -17,5 +17,8 @@ include features/profiling/profiling.scc
 # we want it to be a built in kernel module (=y)
 include cfg/imx8/phy-fsl-imx8mq-usb/phy-fsl-imx8mq-usb.scc
 
+# Enable i.MX8 ECSPI and partitioned SPI NOR flash support
+include cfg/imx8/imx8-spi-nor/imx8-spi-nor.scc
+
 # this should be at the end
 include nfs-boot-enable.scc

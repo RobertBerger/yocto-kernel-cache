@@ -1,0 +1,4 @@
+define KFEATURE_DESCRIPTION "Enable i.MX8 ECSPI and partitioned SPI NOR flash support"
+define KFEATURE_COMPATIBILITY board
+
+kconf hardware imx8-spi-nor.cfg
